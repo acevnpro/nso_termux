@@ -3,6 +3,8 @@
 phở bò : https://www.facebook.com/groups/nro.termux<br><br>
 
 zalo : https://zalo.me/g/nran3u1pi3hgm9mq5mpc <br>
+
+SRC game được chia sẻ bởi Trưởng Quốc Thiện https://nsoexe.com/
  
 <br>
 Hướng dẫn cài đặt<br><br>https://www.youtube.com/watch?v=8Xpy_vyFeg4
@@ -11,12 +13,15 @@ lưu ý về bản mới ngrok phải có tài khoản đã ép thẻ visa để
 
 tất cả những file cần thiết cho các dự án :https://drive.google.com/drive/folders/1m9yQjo7JuaKr8So16u8k2hkGrO-xVL9V?usp=sharing
   <br><br>
-tải src về giải nén ở dowload link :<br><br> https://drive.google.com/file/d/1u4x9Fc4mbXsm2yAcC4Nop26pHzWaJOqg/view?usp=sharing
+tải src về giải nén ở thư mục dowload link :<br><br> https://drive.google.com/file/d/1OS85oyU63x8BPL9vfbZp0C2B7I5xpmPc/view?usp=sharing
 
 <br><br>
 tải termux bản github tại đây    <br>https://github.com/termux/termux-app/releases/tag/v0.118.3
 <br>
 ai có rồi bỏ qua<br><br>
+
+phiên bản có thể kết hợp với ksweb nếu bị lỗi LAMP termux nếu không lỗi thì không cần cài ksweb !
+
 vào termux lần lượt viết lệnh :<br><br>
 ```
 termux-wake-lock
@@ -41,14 +46,14 @@ pkg install python wget -y
 <br><br>
 
 ```
- wget https://github.com/acevnpro/nso_termux/releases/download/v1/nso.py
+ wget https://github.com/acevnpro/nso_termux/releases/download/v2/nso.py
 ```
 
 <br><br>
 
 hoặc<br>
 ```
-curl -O https://github.com/acevnpro/nso_termux/releases/download/v1/nso.py
+curl -O https://github.com/acevnpro/nso_termux/releases/download/v2/nso.py
 ```
 nếu wget lỗi !
 <br><br><br>
