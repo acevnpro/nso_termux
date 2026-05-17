@@ -5,7 +5,7 @@ phở bò : https://www.facebook.com/groups/nro.termux<br><br>
 zalo : https://zalo.me/g/nran3u1pi3hgm9mq5mpc <br>
  
 <br>
-Hướng dẫn cài đặt<br><br>
+Hướng dẫn cài đặt<br><br>https://www.youtube.com/watch?v=8Xpy_vyFeg4
 
 lưu ý về bản mới ngrok phải có tài khoản đã ép thẻ visa để xác minh web tạo tk dùng cloudflare Free nên có thể bật thoải mái  <br><br>
 
