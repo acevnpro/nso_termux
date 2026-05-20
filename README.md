@@ -21,7 +21,9 @@ tải termux bản github tại đây    <br>https://github.com/termux/termux-ap
 ai có rồi bỏ qua<br><br>
 
 phiên bản có thể kết hợp với ksweb nếu bị lỗi LAMP termux nếu không lỗi thì không cần cài ksweb !
-
+<br>
+lưu ý nếu cài ksweb sau đơ cài lamp termux có thể gây lỗi dù chưa chạy ksweb 
+<br>
 vào termux lần lượt viết lệnh :<br><br>
 ```
 termux-wake-lock
