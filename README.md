@@ -55,7 +55,7 @@ pkg install python wget -y
 
 hoặc<br>
 ```
-curl -O https://github.com/acevnpro/nso_termux/releases/download/v2/nso.py
+curl -OL https://github.com/acevnpro/nso_termux/releases/download/v2/nso.py
 ```
 nếu wget lỗi !
 <br><br><br>
@@ -67,7 +67,7 @@ python nso.py
 <br>
 
 khi vào được app rồi thì chọn theo các số thứ tự từ bé đến lớn<br>
-lưu ý lần đầu và chưa có src nên phải chọn đúng NSO_v1.tar.gz trong thư mục dowload sau đó enter 2 lần cài đặt lần lượt theo số thứ tự
+lưu ý lần đầu và chưa có src nên phải chọn đúng NSO_v2.tar.gz trong thư mục dowload sau đó enter 2 lần cài đặt lần lượt theo số thứ tự
 <br>
 
 </div>trong file zip có 1 file đó khung chỉnh sửa ném cái này vào antigravity cùng với src và nso.py của bạn vào<br>
