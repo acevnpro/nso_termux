@@ -48,14 +48,14 @@ pkg install python wget -y
 <br><br>
 
 ```
- wget https://github.com/acevnpro/nso_termux/releases/download/v2/nso.py
+ wget https://github.com/quly6-beep/nso_termux/releases/download/v2/nso.py
 ```
 
 <br><br>
 
 hoặc<br>
 ```
-curl -OL https://github.com/acevnpro/nso_termux/releases/download/v2/nso.py
+curl -OL https://github.com/quly6-beep/nso_termux/releases/download/v2/nso.py
 ```
 nếu wget lỗi !
 <br><br><br>
